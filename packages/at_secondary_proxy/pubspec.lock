@@ -45,10 +45,10 @@ packages:
     dependency: "direct main"
     description:
       name: at_lookup
-      sha256: a72ba90ed219e964fbf987abe2e14c111bbc7e09f6c3e922b5774cace2adb509
+      sha256: "2ef2a487d2b0efc358234938d6dfffc285b228d4d938936029604c90c4b26ce5"
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.0"
+    version: "4.3.0"
   at_utils:
     dependency: "direct main"
     description:
